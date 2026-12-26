@@ -130,6 +130,16 @@ nav a[aria-current="page"] {
   color: white;
 }
 
+.clip-embed {
+  display: block;
+  width: min(420px, 100%);
+  aspect-ratio: 9 / 16;
+  margin: 1rem auto 0;
+  border: 0;
+  border-radius: 12px;
+  background: #000;
+}
+
 .spec-list {
   display: grid;
   grid-template-columns: max-content 1fr;
