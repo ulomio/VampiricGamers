@@ -1,116 +1,60 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>My Gaming Setup</title>
-
-<style>
-
-body{
-margin:0;
-font-family: Arial, sans-serif;
-background:#0f0f14;
-color:white;
-}
-
-nav{
-background:#1b1b24;
-padding:15px;
-text-align:center;
-}
-
-nav a{
-color:#bbb;
-margin:0 15px;
-text-decoration:none;
-font-weight:bold;
-}
-
-nav a:hover{
-color:#b30018;
-}
-
-.container{
-max-width:1000px;
-margin:auto;
-padding:40px 20px;
-}
-
-.card{
-background:#1b1b24;
-padding:25px;
-margin:20px 0;
-border-radius:10px;
-}
-
-.card:hover{
-box-shadow:
-0 0 10px #b30018,
-0 0 20px #660000;
-transform: scale(1.02);
-transition: 0.2s;
-}
-
-.hero h1{
-font-size:48px;
-color:#b30018;
-text-shadow:
-0 0 5px #b30018,
-0 0 10px #b30018,
-0 0 20px #660000;
-}
-
-.setup-img{
-width:100%;
-border-radius:10px;
-margin-top:15px;
-}
-
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ilmar's PC specs and gaming gear.">
+  <title>My Gaming Setup | Vampiric Gamers</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="games.html">Games</a>
+    <a href="clips.html">Clips</a>
+    <a href="setup.html" aria-current="page">My Setup</a>
+  </nav>
 
-<nav>
-<a href="index.html">Home</a>
-<a href="games.html">Games</a>
-<a href="clips.html">Clips</a>
-<a href="setup.html">My Setup</a>
-</nav>
+  <main class="container">
+    <h1 class="page-title">My Gaming Setup</h1>
 
-<div class="container">
+    <section class="card">
+      <h2>PC Specs</h2>
+      <dl class="spec-list">
+        <dt>CPU</dt>
+        <dd>Intel Core i5-8400 @ 2.80 GHz</dd>
+        <dt>GPU</dt>
+        <dd>NVIDIA GeForce GTX 1060 3GB</dd>
+        <dt>RAM</dt>
+        <dd>16 GB</dd>
+        <dt>Storage</dt>
+        <dd>1.94 TB</dd>
+      </dl>
+    </section>
 
-<h1>My Gaming Setup</h1>
+    <section class="card">
+      <h2>Gaming Gear</h2>
+      <dl class="spec-list">
+        <dt>Mouse</dt>
+        <dd>Predator Cestus 315</dd>
+        <dt>Keyboard</dt>
+        <dd>Razer BlackWidow V3 Mini HyperSpeed (65%)</dd>
+        <dt>Headset</dt>
+        <dd>RIG 800 PRO</dd>
+        <dt>Monitor</dt>
+        <dd>27&quot; Samsung Odyssey G5 G55C QHD 165 Hz</dd>
+      </dl>
+    </section>
 
-<div class="card">
-<h2>PC Specs</h2>
+    <section class="card">
+      <h2>See It in Action</h2>
+      <p>I play and stream on PC — come and see how the setup holds up live.</p>
+      <div class="button-row">
+        <a class="button" href="https://www.twitch.tv/ulomio">Watch on Twitch</a>
+      </div>
+    </section>
+  </main>
 
-<p>CPU: Intel(R) Core(TM) i5-8400 CPU @ 2.80GHz (2.81 GHz)</p>
-<p>GPU: NVIDIA GeForce GTX 1060 3GB</p>
-<p>RAM: 16.0 GB/p>
-<p>Storage: 1.94 TB</p>
-
-</div>
-
-<div class="card">
-<h2>Gaming Gear</h2>
-
-<p>Mouse: PREDATOR CESTUS 315</p>
-<p>Keyboard: Razer BLACKWIDOW (V3) MINI HYPERSPEED (65%)</p>
-<p>Headset: RIG-800 PRO</p>
-<p>Monitor: 27" Odyssey G5 G55C QHD 165Hz-GamingMonitor</p>
-
-</div>
-
-<div class="card">
-<h2>My Setup</h2>
-
-<img src="setup.jpg" class="setup-img">
-
-<p>My gaming desk setup.</p>
-
-</div>
-
-</div>
-
+  <footer>Vampiric Gamers • Made by Ilmar</footer>
 </body>
 </html>

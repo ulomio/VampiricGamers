@@ -1,107 +1,49 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Game Clips</title>
-
-<style>
-
-body{
-margin:0;
-font-family: Arial, sans-serif;
-background:#0f0f14;
-color:white;
-}
-
-nav{
-background:#1b1b24;
-padding:15px;
-text-align:center;
-}
-
-nav a{
-color:#bbb;
-margin:0 15px;
-text-decoration:none;
-font-weight:bold;
-}
-
-nav a:hover{
-color:#b30018;
-}
-
-.container{
-max-width:1000px;
-margin:auto;
-padding:40px 20px;
-}
-
-.hero h1{
-font-size:48px;
-color:#b30018;
-text-shadow:
-0 0 5px #b30018,
-0 0 10px #b30018,
-0 0 20px #660000;
-}
-
-.card{
-background:#1b1b24;
-padding:25px;
-margin:30px 0;
-border-radius:10px;
-}
-
-.card:hover{
-box-shadow:
-0 0 10px #b30018,
-0 0 20px #660000;
-transform: scale(1.02);
-transition: 0.2s;
-}
-
-video{
-width:100%;
-border-radius:10px;
-margin-top:15px;
-}
-
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ilmar's gaming clips from Twitch, TikTok and YouTube.">
+  <title>Game Clips | Vampiric Gamers</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="games.html">Games</a>
+    <a href="clips.html" aria-current="page">Clips</a>
+    <a href="setup.html">My Setup</a>
+  </nav>
 
-<nav>
-<a href="index.html">Home</a>
-<a href="games.html">Games</a>
-<a href="clips.html">Clips</a>
-<a href="setup.html">My Setup</a>
-</nav>
+  <main class="container">
+    <h1 class="page-title">Game Clips</h1>
 
-<div class="container">
+    <section class="card">
+      <h2>Twitch Clips</h2>
+      <p>Highlights from my Apex Legends and Overwatch streams.</p>
+      <div class="button-row">
+        <a class="button" href="https://www.twitch.tv/ulomio/clips">Watch Twitch clips</a>
+        <a class="button" href="https://www.twitch.tv/ulomio">Visit my channel</a>
+      </div>
+    </section>
 
-<h1>Game Clips</h1>
+    <section class="card">
+      <h2>TikTok</h2>
+      <p>Short clips and gaming moments as <strong>@ilmarots</strong>.</p>
+      <div class="button-row">
+        <a class="button" href="https://www.tiktok.com/@ilmarots">Watch on TikTok</a>
+      </div>
+    </section>
 
-<div class="card">
-<h2>Overwatch Clip</h2>
-<p>Nice play I got in a match.</p>
+    <section class="card">
+      <h2>YouTube</h2>
+      <p>Longer videos and uploads as <strong>Ulomio</strong>.</p>
+      <div class="button-row">
+        <a class="button" href="https://www.youtube.com/@Ulomio">Watch on YouTube</a>
+      </div>
+    </section>
+  </main>
 
-<video controls>
-<source src="clip1.mp4" type="video/mp4">
-</video>
-
-</div>
-
-<div class="card">
-<h2>Warframe Clip</h2>
-<p>Just messing around in missions.</p>
-
-<video controls>
-<source src="clip2.mp4" type="video/mp4">
-</video>
-
-</div>
-
-</div>
-
+  <footer>Vampiric Gamers • Made by Ilmar</footer>
 </body>
 </html>

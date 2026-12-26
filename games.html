@@ -1,109 +1,53 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Games I Play</title>
-
-<style>
-
-body{
-margin:0;
-font-family: Arial, sans-serif;
-background:#0f0f14;
-background-image:url("smoke.png");
-background-size:cover;
-background-attachment:fixed;
-color:white;
-}
-
-nav{
-background:#1b1b24;
-padding:15px;
-text-align:center;
-<div class="banner"></div>
-}
-
-nav a{
-color:#bbb;
-margin:0 15px;
-text-decoration:none;
-font-weight:bold;
-}
-
-nav a:hover{
-color:#b30018;
-}
-
-.container{
-max-width:900px;
-margin:auto;
-padding:40px 20px;
-}
-
-.card{
-background:#1b1b24;
-padding:25px;
-margin:20px 0;
-border-radius:10px;
-}
-
-.card:hover{
-box-shadow:
-0 0 10px #b30018,
-0 0 20px #660000;
-transform: scale(1.02);
-transition: 0.2s;
-}
-
-.hero h1{
-font-size:48px;
-color:#b30018;
-text-shadow:
-0 0 5px #b30018,
-0 0 10px #b30018,
-0 0 20px #660000;
-}
-
-.game-img{
-width:100%;
-border-radius:8px;
-margin-top:10px;
-}
-
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Games Ilmar plays and streams, including Apex Legends, Overwatch and Warframe.">
+  <title>Games I Play | Vampiric Gamers</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="games.html" aria-current="page">Games</a>
+    <a href="clips.html">Clips</a>
+    <a href="setup.html">My Setup</a>
+  </nav>
 
-<nav>
-<a href="index.html">Home</a>
-<a href="games.html">Games</a>
-<a href="clips.html">Clips</a>
-<a href="setup.html">My Setup</a>
-</nav>
+  <main class="container">
+    <h1 class="page-title">Games I Play</h1>
 
-<div class="container">
+    <section class="card">
+      <h2>Apex Legends</h2>
+      <p>One of my main stream games. My mains are <strong>Seer</strong> and <strong>Revenant</strong>.</p>
+    </section>
 
-<h1>Games I Play</h1>
+    <section class="card">
+      <h2>Overwatch</h2>
+      <p>Grinding matches and collecting clips. My mains are <strong>Sombra</strong> and <strong>Moira</strong>.</p>
+    </section>
 
-<div class="card">
-<h2>Overwatch</h2>
-<p>Grinding matches and collecting clips.</p>
-<img src="overwatch.jpg" class="game-img">
-</div>
+    <section class="card">
+      <h2>Warframe</h2>
+      <p>Still one of my favourites and one of my most-played games.</p>
+    </section>
 
-<div class="card">
-<h2>Warframe</h2>
-<p>Still one of my favorites.</p>
-<img src="warframe.jpg" class="game-img">
-</div>
+    <section class="card">
+      <h2>Dead by Daylight</h2>
+      <p>Gripped by the Entity.</p>
+    </section>
 
-<div class="card">
-<h2>Dead By Daylight</h2>
-<p>Grapped By The Entity.</p>
-<img src="DBD.jpg" class="game-img">
-</div>
+    <section class="card">
+      <h2>Watch Me Play</h2>
+      <p>Catch the games live, or check out the clips afterwards.</p>
+      <div class="button-row">
+        <a class="button" href="https://www.twitch.tv/ulomio">Twitch: ulomio</a>
+        <a class="button" href="clips.html">Game clips</a>
+      </div>
+    </section>
+  </main>
 
-</div>
-
+  <footer>Vampiric Gamers • Made by Ilmar</footer>
 </body>
 </html>
