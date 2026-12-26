@@ -144,6 +144,32 @@ nav a[aria-current="page"] {
   background: #000;
 }
 
+.table-wrap {
+  overflow-x: auto;
+}
+
+.guide-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 620px;
+}
+
+.guide-table th,
+.guide-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.guide-table th {
+  color: var(--accent-bright);
+}
+
+.guide-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
 .spec-list {
   display: grid;
   grid-template-columns: max-content 1fr;
