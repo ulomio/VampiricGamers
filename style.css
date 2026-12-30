@@ -47,8 +47,50 @@ nav a {
 
 nav a:hover,
 nav a:focus-visible,
-nav a[aria-current="page"] {
+nav a[aria-current="page"],
+nav a.active {
   color: var(--accent-bright);
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: none;
+  min-width: 11rem;
+  padding: 0.5rem;
+  background: rgba(27, 27, 36, 0.98);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 0.45rem 0.75rem;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu a:focus-visible {
+  background: rgba(179, 0, 24, 0.22);
+}
+
+.nav-dropdown:hover .dropdown-menu,
+.nav-dropdown:focus-within .dropdown-menu {
+  display: block;
+}
+
+@media (hover: none) {
+  .dropdown-menu {
+    display: none !important;
+  }
 }
 
 .hero {
@@ -131,6 +173,44 @@ nav a[aria-current="page"] {
 .button:hover,
 .button:focus-visible {
   background: var(--accent);
+  color: white;
+}
+
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.guide-button {
+  display: block;
+  padding: 1.25rem;
+  border: 1px solid var(--accent);
+  border-radius: 12px;
+  color: var(--text);
+  background: rgba(179, 0, 24, 0.22);
+  text-decoration: none;
+}
+
+.guide-button strong {
+  display: block;
+  font-size: 1.35rem;
+  margin-bottom: 0.35rem;
+}
+
+.guide-button span {
+  color: var(--muted);
+}
+
+.guide-button:hover,
+.guide-button:focus-visible {
+  background: var(--accent);
+  color: white;
+}
+
+.guide-button:hover span,
+.guide-button:focus-visible span {
   color: white;
 }
 
